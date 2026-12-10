@@ -4,21 +4,9 @@ let res = [];
 
 
 
-for (let i = 0; i < arr.length; i++) {
-    
-    
-    
-    
-    for (let j = 0; j < arr.length; j++) {
- 
-        if (arr[i] == arr[j]) {
-
-            if (res.indexOf(arr[i]) === -1) {
-                res.push(arr[i])
-                break;
-            }
-        }
+for(let key of arr){
+    if(res.indexOf(key)==-1){
+        res.push(key)
     }
 }
-
 console.log(res)

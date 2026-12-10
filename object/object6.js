@@ -24,11 +24,10 @@ let obj = {
 
 }
 
-for(let product in obj){
-    console.log(product)
+for(let key in obj){
+  if(obj[key].price>=100){
+    console.log(obj[key])
 
 
-      for (let productKey in obj[product]) {
-        console.log(productKey)
-    }
+  }
 }
